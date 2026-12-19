@@ -15,7 +15,6 @@ Siri 大模型的 5 个脚本在 [scripts/siri-llm](scripts/siri-llm)，图标�
 ## 自动更新
 
 - 本地/CI 运行 `python3 scripts/sync_upstream.py`，会从上游拉取最新模块、脚本和图标；有变化才写入文件。
-- GitHub Actions 每天北京时间 09:30 自动执行（也可手动触发），上游有更新时自动提交。
 - Siri 大模型的模块文件会在拉取时自动把上游脚本地址改回本仓库地址，所以更新上游后 iPhone 仍从本仓库加载脚本。
 
 ## 在 iPhone 16 上安装
