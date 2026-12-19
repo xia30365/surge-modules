@@ -12,10 +12,17 @@
 
 Siri 大模型的 5 个脚本在 [scripts/siri-llm](scripts/siri-llm)，图标在 [icons/siri-llm.png](icons/siri-llm.png)，上游 MIT 许可与 NOTICE 保存在 [licenses/siri-llm](licenses/siri-llm)。
 
-## 自动更新
+## iPhone 16 当前状态
 
-- 本地/CI 运行 `python3 scripts/sync_upstream.py`，会从上游拉取最新模块、脚本和图标；有变化才写入文件。
+- `Siri 大模型（GitHub）`：已启用，本地模块由 iCloud 同步到 iPhone，5 个脚本从本仓库拉取；原来的远程模块 `Siri 大模型` 已停用。
+- `Skip Proxy And Real-IP Lists`：继续使用原远程模块；内容和上游最新版一致，本仓库保留了镜像。
+- `Hide VPN Icon`：继续使用原远程模块（未启用）；内容和上游最新版一致，本仓库保留了镜像。
+
+## 更新方式
+
+- 本地运行 `python3 scripts/sync_upstream.py`，会从上游拉取最新模块、脚本和图标；有变化才写入文件，然后提交并推送即可。
 - Siri 大模型的模块文件会在拉取时自动把上游脚本地址改回本仓库地址，所以更新上游后 iPhone 仍从本仓库加载脚本。
+- iPhone 上的 `Siri 大模型（GitHub）` 模块文本来自本仓库的 `modules/Siri-LLM.sgmodule`（模块名改为 `Siri 大模型（GitHub）`）。若上游模块头部或脚本清单变化，需要把新文件重新同步到 iCloud 的 `Surge Documents` 并替换该文件；仅脚本逻辑更新时，Surge 会直接从本仓库拉新脚本。
 
 ## 在 iPhone 16 上安装
 
